@@ -3,7 +3,7 @@ import Navbar from './Navbar';
 import Img from './Img';
 import Invest from './Invest';
 import Trust from './Trust';
-import Connect from './connect';
+import Connect from './Connect';
 import Exact from './Exact';
 import Free from './Free';
 import Account from './Account';
