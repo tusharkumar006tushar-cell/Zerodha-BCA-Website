@@ -1,0 +1,13 @@
+.invest{
+    margin-top: 20px;
+}
+
+
+button{
+    background-color : blue;
+    height: 40px;
+    width: 230px;
+    color: aliceblue;
+    border: none;
+    border-radius: 10px;
+}

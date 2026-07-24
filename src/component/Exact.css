@@ -1,0 +1,15 @@
+.un{
+    
+    margin-top: 50px;
+}
+.unbeat{
+    display: flex;
+    margin-top: 50px;
+}
+.beat img{
+    height: 150px;
+    display: flex;
+}
+.beat{
+    display: flex;
+}

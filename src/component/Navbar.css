@@ -1,0 +1,22 @@
+.logo img{
+    text-align: left;
+    height: 20px;
+    margin-top: 20px;
+}
+
+
+.options ul li{
+    display: flex;
+    list-style: none;
+    margin-left: 120px;
+}
+.parent{
+    display :flex ;
+    justify-content: space-between;
+    position: fixed;
+    background-color: aliceblue;
+}
+ul{
+    display: flex;
+    gap: 0px;
+}

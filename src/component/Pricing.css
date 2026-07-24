@@ -1,0 +1,179 @@
+.charges-page{
+    width:100%;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#424242;
+}
+
+
+.hero{
+    text-align:center;
+    margin:70px 0;
+}
+
+.hero h1{
+    font-size:52px;
+    font-weight:600;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#666;
+}
+
+
+
+.pricing-cards{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.pricing-card{
+    flex:1;
+    text-align:center;
+}
+
+.pricing-card img{
+    width:220px;
+    height:180px;
+    object-fit:contain;
+}
+
+.pricing-card h2{
+    font-size:28px;
+    color:#222;
+    margin:20px 0 15px;
+}
+
+.pricing-card p{
+    font-size:16px;
+    color:#666;
+    line-height:1.8;
+}
+
+
+
+.charges{
+    width:90%;
+    max-width:1200px;
+    margin:90px auto;
+}
+
+.main-heading{
+    text-align:center;
+    font-size:42px;
+    color:#222;
+    margin-bottom:70px;
+}
+
+.charge-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:70px;
+    padding:40px 0;
+    border-bottom:1px solid #e6e6e6;
+}
+
+.charge-left{
+    width:32%;
+}
+
+.charge-right{
+    width:68%;
+}
+
+.charge-left h2{
+    font-size:30px;
+    color:#222;
+    font-weight:600;
+    line-height:1.5;
+    margin:0;
+}
+
+.charge-right p{
+    font-size:16px;
+    color:#666;
+    line-height:1.9;
+    margin-bottom:15px;
+}
+
+.charge-row:hover{
+    background:#fafafa;
+    transition:.3s;
+}
+
+
+
+.footer{
+    width:100%;
+    background:#fbfbfb;
+    border-top:1px solid #e5e5e5;
+    margin-top:80px;
+    padding:60px 0;
+}
+
+.footer-content{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.footer-content p{
+    font-size:13px;
+    color:#777;
+    line-height:1.9;
+    margin-bottom:18px;
+    text-align:justify;
+}
+
+
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .pricing-cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .pricing-card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .pricing-card img{
+        width:180px;
+        height:150px;
+    }
+
+    .charge-row{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .charge-left,
+    .charge-right{
+        width:100%;
+    }
+
+    .charge-left h2{
+        font-size:24px;
+    }
+
+    .main-heading{
+        font-size:34px;
+    }
+}

@@ -1,0 +1,8 @@
+.sukhu{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.ss p{
+    margin-left: 20px;
+}
